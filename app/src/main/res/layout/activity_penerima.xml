@@ -3,7 +3,12 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:padding="16dp">
+    android:padding="10dp">
+    
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="500dp"/>
+    
     <TextView
         android:id="@+id/textReceived"
         android:layout_width="match_parent"
@@ -19,13 +24,14 @@
         android:id="@+id/editReply"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Balas pesan..."
+        android:hint="Balas..."
         android:minHeight="48dp" />
     <Button
         android:id="@+id/btnReply"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Kirim Balasan"
-        android:layout_marginTop="12dp"/>
+        android:layout_marginTop="12dp"
+        android:layout_gravity="center_horizontal"/>
 </LinearLayout>
 

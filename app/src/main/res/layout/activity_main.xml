@@ -3,17 +3,23 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:padding="16dp">
+    android:padding="10dp">
+
+    <LinearLayout
+        android:layout_width="405dp"
+        android:layout_height="500dp"/>
+
     <TextView
         android:id="@+id/textMessage"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Belum ada pesan"
+        android:text="Belum ada pesan yang diterima"
         android:layout_marginTop="50dp"
         android:textColor="@color/black"
         android:textSize="16sp"
         android:padding="8dp"
         android:background="#DDDDDD"/>
+
 
     <EditText
         android:id="@+id/editMessage"
@@ -27,6 +33,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Kirim ke Activity 2"
-        android:layout_marginTop="12dp"/>
+        android:layout_marginTop="12dp"
+        android:layout_gravity="center_horizontal"/>
 </LinearLayout>
 
